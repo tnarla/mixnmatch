@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mix n Match</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Mix n Match</h1>
+      <p class="subtitle">Find all the matching pairs</p>
+    </header>
+
+    <div class="stats">
+      <div class="stat">
+        <span class="stat-label">Moves</span>
+        <span id="moves" class="stat-value">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Pairs</span>
+        <span id="pairs" class="stat-value">0 / 8</span>
+      </div>
+    </div>
+
+    <div id="board" class="board"></div>
+
+    <button id="reset" class="btn">New Game</button>
+
+    <div id="win" class="win hidden">
+      <p>You matched them all!</p>
+      <p id="win-stats"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
